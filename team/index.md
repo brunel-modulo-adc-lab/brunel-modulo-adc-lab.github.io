@@ -5,9 +5,15 @@ nav:
   tooltip: About our team
 ---
 
-{% include section.html size="wide" %}
+{% include section.html background="images/team/group-photo.jpg" dark=true %}
+
+<div class="team-banner" markdown="1">
 
 # Team
+
+</div>
+
+{% include section.html size="wide" %}
 
 <div class="team-layout">
 <div class="team-members">
