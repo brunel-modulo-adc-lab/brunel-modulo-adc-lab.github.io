@@ -52,7 +52,7 @@
 
 // team page banner: group photo as section background
 section:has(.team-banner) {
-  min-height: clamp(220px, 34vw, 480px);
+  aspect-ratio: 2000 / 1049; // show the whole photo, down to the waist
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -60,7 +60,6 @@ section:has(.team-banner) {
 
 section:has(.team-banner):before {
   opacity: 0.6;
-  background-position: 50% 35%;
 }
 
 .team-banner h1 {
