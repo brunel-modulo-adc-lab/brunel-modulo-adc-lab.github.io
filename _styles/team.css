@@ -43,5 +43,21 @@
     grid-template-columns: 1fr;
   }
 }
+section:has(.team-banner) {
+  min-height: clamp(220px, 34vw, 480px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+section:has(.team-banner):before {
+  opacity: 0.6;
+  background-position: 50% 35%;
+}
+
+.team-banner h1 {
+  margin: 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
 
 /*# sourceMappingURL=team.css.map */
