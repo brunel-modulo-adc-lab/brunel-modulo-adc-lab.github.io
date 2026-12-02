@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en" data-dark="false">
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <!--
+  put your analytics (e.g. Google Analytics) tracking code here
+-->
+
+  <!--
+  put your search engine verification (e.g. Google Search Console) tag here
+-->
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Data | Modulo ADC Research</title>
+
+<link rel="icon" href="/images/icon.png">
+
+<meta name="title" content="Data">
+<meta name="description" content="Brunel University of London. Modulo ADC sampling systems for high-dynamic-range signal acquisition, from theory and algorithms to FPGA hardware.">
+
+<meta property="og:title" content="Data">
+<meta property="og:site_title" content="Modulo ADC Research">
+<meta property="og:description" content="Brunel University of London. Modulo ADC sampling systems for high-dynamic-range signal acquisition, from theory and algorithms to FPGA hardware.">
+<meta property="og:url" content="https://brunel-modulo-adc-lab.github.io">
+<meta property="og:image" content="/images/share.jpg">
+<meta property="og:locale" content="en_US">
+
+<meta property="twitter:title" content="Data">
+<meta property="twitter:description" content="Brunel University of London. Modulo ADC sampling systems for high-dynamic-range signal acquisition, from theory and algorithms to FPGA hardware.">
+<meta property="twitter:url" content="https://brunel-modulo-adc-lab.github.io">
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:image" content="/images/share.jpg">
+
+
+  <meta property="og:type" content="website">
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "WebSite",
+    
+    "name": "Data",
+    "description": "Brunel University of London. Modulo ADC sampling systems for high-dynamic-range signal acquisition, from theory and algorithms to FPGA hardware.",
+    "headline": "Data",
+    "publisher": {
+      "@type": "Organization",
+      "logo": { "@type": "ImageObject", "url": "/images/icon.png" }
+    },
+    "url": "https://brunel-modulo-adc-lab.github.io"
+  }
+</script>
+
+<link rel="alternate" type="application/rss+xml" href="https://brunel-modulo-adc-lab.github.io/feed.xml">
+
+  <!-- Google Fonts -->
+<!-- automatically get url from fonts used in theme file -->
+
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+
+<!-- Font Awesome icons (load asynchronously due to size) -->
+
+<link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet" media="none" onload="this.removeAttribute('media'); this.onload = null;">
+<noscript>
+  <link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet">
+</noscript>
+
+  <!-- third party styles -->
+<!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
+<link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
+
+<!-- include all sass in styles folder -->
+
+
+  
+    <link href="/_styles/-theme.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/alert.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/all.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/anchor.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/background.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/body.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/bold.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/button.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/card.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/checkbox.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/citation.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/code.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/cols.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/dark-toggle.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/details.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/feature.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/figure.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/float.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/font.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/footer.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/form.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/grid.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/header.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/heading.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/highlight.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/icon.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/image.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/link.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/list.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/main.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/paragraph.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/portrait.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/post-excerpt.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/post-info.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/post-nav.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/quote.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/rule.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/search-box.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/search-info.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/section.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/signals.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/table.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/tags.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/team.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/textbox.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/theorem.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/toc.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/tooltip.css?v=1796223371" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/util.css?v=1796223371" rel="stylesheet">
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+<!-- include all css in styles folder -->
+
+
+
+  <!-- third party scripts -->
+<script src="https://unpkg.com/@popperjs/core@2" defer></script>
+<script src="https://unpkg.com/tippy.js@6" defer></script>
+<script src="https://unpkg.com/mark.js@8" defer></script>
+
+<!-- include all js in scripts folder -->
+
+
+  <script src="/_scripts/anchors.js?v=1796223371"></script>
+
+  <script src="/_scripts/dark-mode.js?v=1796223371"></script>
+
+  <script src="/_scripts/fetch-tags.js?v=1796223371"></script>
+
+  <script src="/_scripts/search.js?v=1796223371"></script>
+
+  <script src="/_scripts/signals.js?v=1796223371"></script>
+
+  <script src="/_scripts/site-search.js?v=1796223371"></script>
+
+  <script src="/_scripts/table-wrap.js?v=1796223371"></script>
+
+  <script src="/_scripts/toc.js?v=1796223371"></script>
+
+  <script src="/_scripts/tooltip.js?v=1796223371"></script>
+
+
+</head>
+
+  <body data-toc>
+    
+
+
+
+
+
+
+
+<header class="background" style="--image: url('/images/header.svg')" data-dark="true">
+  <a href="/" class="home">
+    
+      <span class="logo">
+        
+          <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100">
+  <rect x="4" y="4" width="92" height="92" rx="16" fill="none" stroke="#93c5fd" stroke-width="5"></rect>
+  <line x1="14" y1="34" x2="86" y2="34" stroke="#93c5fd" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="4 4"></line>
+  <line x1="14" y1="66" x2="86" y2="66" stroke="#93c5fd" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="4 4"></line>
+  <polyline points="14,58 26,34 26,66 40,34 40,66 54,34 54,66 68,34 68,66 86,40" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"></polyline>
+</svg>
+
+        
+      </span>
+    
+    
+      <span class="title-text" data-tooltip="Home">
+        
+          <span class="title">Modulo ADC Research</span>
+        
+        
+          <span class="subtitle">Brunel University of London</span>
+        
+      </span>
+    
+  </a>
+
+  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+
+  <nav>
+    
+    
+      
+        <a href="/theory/" data-tooltip="Single- and multi-channel modulo sampling theory">
+          Theory
+        </a>
+      
+    
+      
+        <a href="/algorithms/" data-tooltip="Signal reconstruction from folded samples">
+          Algorithms
+        </a>
+      
+    
+      
+        <a href="/hardware/" data-tooltip="FPGA modulo ADC prototype">
+          Hardware
+        </a>
+      
+    
+      
+        <a href="/applications/" data-tooltip="Radar, communications and speech">
+          Applications
+        </a>
+      
+    
+      
+        <a href="/data/" data-tooltip="Measured modulo ADC signals">
+          Data
+        </a>
+      
+    
+      
+        <a href="/publications/" data-tooltip="Published works">
+          Publications
+        </a>
+      
+    
+      
+        <a href="/team/" data-tooltip="About our team">
+          Team
+        </a>
+      
+    
+      
+        <a href="/contact/" data-tooltip="Email and address">
+          Contact
+        </a>
+      
+    
+  </nav>
+</header>
+
+    
+      
+
+<aside class="toc" aria-label="research navigation">
+  <p class="toc-heading">Contents</p>
+  <ul>
+    <li>
+      <a href="/" class="toc-page">
+        Home
+      </a>
+      
+    </li>
+    
+      
+      
+      <li>
+        <a href="/theory/" class="toc-page">
+          Theory
+        </a>
+        
+      </li>
+    
+      
+      
+      <li>
+        <a href="/algorithms/" class="toc-page">
+          Algorithms
+        </a>
+        
+      </li>
+    
+      
+      
+      <li>
+        <a href="/hardware/" class="toc-page">
+          Hardware
+        </a>
+        
+      </li>
+    
+      
+      
+      <li>
+        <a href="/applications/" class="toc-page">
+          Applications
+        </a>
+        
+      </li>
+    
+      
+      
+      <li>
+        <a href="/data/" class="toc-page" aria-current="page">
+          Data
+        </a>
+        
+          <!-- filled with this page's h2 sections by toc.js -->
+          <ul class="toc-sections"></ul>
+        
+      </li>
+    
+  </ul>
+</aside>
+
+    
+    <main>
+      <!--
+  modify main content of page:
+  - add section breaks
+  - attach section properties
+  - filter out blank sections
+-->
+
+
+
+
+
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <h1 id="data">Data</h1>
+
+<p>We release measured signals from our modulo ADC prototype for the development and evaluation of recovery algorithms.
+Each record contains the input and the folded output of the analog folding circuit, captured simultaneously on two channels of an oscilloscope.
+This first release contains four single-channel records, and further records, including multi-channel records, will be added.</p>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<h2 id="download">Download</h2>
+
+<div class="data-actions">
+
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="/data/files/brunel-modulo-adc-single-channel.zip" data-tooltip="Signals and oscilloscope files of all records" data-style="" aria-label="Signals and oscilloscope files of all records">
+      <i class="icon fa-solid fa-download"></i>
+      
+        <span>Download all records (ZIP)</span>
+      
+    </a>
+  </div>
+
+
+</div>
+
+<div class="file-links">
+  <span>Individual records</span>
+  <a href="/data/files/S01.zip" download="" data-tooltip="Sinc pulse, λ = 0.36 V"><i class="icon fa-solid fa-file-zipper"></i>S01</a>
+  <a href="/data/files/S02.zip" download="" data-tooltip="Sum of sinc pulses, λ = 0.36 V"><i class="icon fa-solid fa-file-zipper"></i>S02</a>
+  <a href="/data/files/S03.zip" download="" data-tooltip="Sum of sinc pulses, λ = 0.1 V"><i class="icon fa-solid fa-file-zipper"></i>S03</a>
+  <a href="/data/files/S04.zip" download="" data-tooltip="Sinc pulse, λ = 0.48 V"><i class="icon fa-solid fa-file-zipper"></i>S04</a>
+</div>
+
+<p>Each archive contains the signals as CSV, MAT and NPZ files, a README with the parameters of the record, and the original oscilloscope files.
+The data are released under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> license.
+If you use them, please cite <a href="https://doi.org/10.1109/OJCAS.2026.3694303">An FPGA-Calibrated Modulo ADC for High-Dynamic-Range Signal Acquisition</a> (IEEE Open Journal of Circuits and Systems, 2026).</p>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<h2 id="example">Example</h2>
+
+<p>The code below recovers record S02 offline.
+Each folded sample is shifted by the multiple of 2λ that brings it closest to the median of the preceding recovered samples, and a median filter then removes the samples captured during a fold.
+This method relies on the oversampling factor of 125 of the record, and the methods on our <a href="../algorithms/">Algorithms</a> page operate at lower sampling rates.</p>
+
+<div class="code-tabs">
+
+  <div class="language-python highlighter-rouge">
+<div class="highlight"><pre class="highlight"><code><span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="n">np</span>
+<span class="kn">from</span> <span class="nn">urllib.request</span> <span class="kn">import</span> <span class="n">urlopen</span>
+<span class="kn">from</span> <span class="nn">scipy.ndimage</span> <span class="kn">import</span> <span class="n">median_filter</span>
+
+<span class="n">url</span> <span class="o">=</span> <span class="s">"https://brunel-modulo-adc-lab.github.io/data/files/S02.csv"</span>
+<span class="n">t</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="p">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="n">urlopen</span><span class="p">(</span><span class="n">url</span><span class="p">),</span> <span class="n">delimiter</span><span class="o">=</span><span class="s">","</span><span class="p">,</span> <span class="n">skiprows</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">unpack</span><span class="o">=</span><span class="bp">True</span><span class="p">)</span>
+<span class="n">lam</span> <span class="o">=</span> <span class="mf">0.36</span>                                   <span class="c1"># folding threshold (V)
+</span>
+<span class="n">k</span> <span class="o">=</span> <span class="n">np</span><span class="p">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">y</span><span class="p">))</span>                         <span class="c1"># folding integer
+</span><span class="n">x_hat</span> <span class="o">=</span> <span class="n">y</span><span class="p">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">y</span><span class="p">)):</span>
+    <span class="n">m</span> <span class="o">=</span> <span class="n">np</span><span class="p">.</span><span class="n">median</span><span class="p">(</span><span class="n">x_hat</span><span class="p">[</span><span class="nb">max</span><span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">0</span><span class="p">):</span><span class="n">n</span><span class="p">])</span>    <span class="c1"># median of the preceding samples
+</span>    <span class="n">k</span><span class="p">[</span><span class="n">n</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="p">.</span><span class="nb">round</span><span class="p">((</span><span class="n">m</span> <span class="o">-</span> <span class="n">y</span><span class="p">[</span><span class="n">n</span><span class="p">])</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">lam</span><span class="p">))</span>
+    <span class="n">x_hat</span><span class="p">[</span><span class="n">n</span><span class="p">]</span> <span class="o">=</span> <span class="n">y</span><span class="p">[</span><span class="n">n</span><span class="p">]</span> <span class="o">+</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">lam</span> <span class="o">*</span> <span class="n">k</span><span class="p">[</span><span class="n">n</span><span class="p">]</span>
+
+<span class="n">x_hat</span> <span class="o">=</span> <span class="n">median_filter</span><span class="p">(</span><span class="n">x_hat</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s">"nearest"</span><span class="p">)</span>  <span class="c1"># samples taken during a fold
+</span><span class="n">x_hat</span> <span class="o">+=</span> <span class="n">np</span><span class="p">.</span><span class="n">mean</span><span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">x_hat</span><span class="p">)</span>                  <span class="c1"># recovery is unique up to a constant
+</span>
+<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="n">plt</span>
+<span class="n">plt</span><span class="p">.</span><span class="n">plot</span><span class="p">(</span><span class="n">t</span> <span class="o">*</span> <span class="mf">1e6</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.3</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s">"input"</span><span class="p">)</span>
+<span class="n">plt</span><span class="p">.</span><span class="n">plot</span><span class="p">(</span><span class="n">t</span> <span class="o">*</span> <span class="mf">1e6</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s">"folded output"</span><span class="p">)</span>
+<span class="n">plt</span><span class="p">.</span><span class="n">plot</span><span class="p">(</span><span class="n">t</span> <span class="o">*</span> <span class="mf">1e6</span><span class="p">,</span> <span class="n">x_hat</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s">"recovered"</span><span class="p">)</span>
+<span class="n">plt</span><span class="p">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s">"Time (µs)"</span><span class="p">);</span> <span class="n">plt</span><span class="p">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s">"Voltage (V)"</span><span class="p">);</span> <span class="n">plt</span><span class="p">.</span><span class="n">legend</span><span class="p">();</span> <span class="n">plt</span><span class="p">.</span><span class="n">show</span><span class="p">()</span>
+</code></pre></div>  </div>
+
+  <div class="language-matlab highlighter-rouge">
+<div class="highlight"><pre class="highlight"><code><span class="n">url</span> <span class="o">=</span> <span class="s1">'https://brunel-modulo-adc-lab.github.io/data/files/S02.csv'</span><span class="p">;</span>
+<span class="n">d</span> <span class="o">=</span> <span class="nb">readmatrix</span><span class="p">(</span><span class="nb">websave</span><span class="p">(</span><span class="s1">'S02.csv'</span><span class="p">,</span> <span class="n">url</span><span class="p">));</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">d</span><span class="p">(:,</span> <span class="mi">1</span><span class="p">);</span> <span class="n">x</span> <span class="o">=</span> <span class="n">d</span><span class="p">(:,</span> <span class="mi">2</span><span class="p">);</span> <span class="n">y</span> <span class="o">=</span> <span class="n">d</span><span class="p">(:,</span> <span class="mi">3</span><span class="p">);</span>
+<span class="n">lambda</span> <span class="o">=</span> <span class="mf">0.36</span><span class="p">;</span>                               <span class="c1">% folding threshold (V)</span>
+
+<span class="n">k</span> <span class="o">=</span> <span class="nb">zeros</span><span class="p">(</span><span class="nb">size</span><span class="p">(</span><span class="n">y</span><span class="p">));</span>                          <span class="c1">% folding integer</span>
+<span class="n">xh</span> <span class="o">=</span> <span class="n">y</span><span class="p">;</span>
+<span class="k">for</span> <span class="n">n</span> <span class="o">=</span> <span class="mi">2</span><span class="p">:</span><span class="nb">numel</span><span class="p">(</span><span class="n">y</span><span class="p">)</span>
+    <span class="n">m</span> <span class="o">=</span> <span class="nb">median</span><span class="p">(</span><span class="n">xh</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">1</span><span class="p">):</span><span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">));</span>     <span class="c1">% median of the preceding samples</span>
+    <span class="n">k</span><span class="p">(</span><span class="n">n</span><span class="p">)</span> <span class="o">=</span> <span class="nb">round</span><span class="p">((</span><span class="n">m</span> <span class="o">-</span> <span class="n">y</span><span class="p">(</span><span class="n">n</span><span class="p">))</span> <span class="p">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">lambda</span><span class="p">));</span>
+    <span class="n">xh</span><span class="p">(</span><span class="n">n</span><span class="p">)</span> <span class="o">=</span> <span class="n">y</span><span class="p">(</span><span class="n">n</span><span class="p">)</span> <span class="o">+</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">lambda</span> <span class="o">*</span> <span class="n">k</span><span class="p">(</span><span class="n">n</span><span class="p">);</span>
+<span class="k">end</span>
+
+<span class="n">xh</span> <span class="o">=</span> <span class="nb">movmedian</span><span class="p">(</span><span class="n">xh</span><span class="p">,</span> <span class="mi">5</span><span class="p">);</span>                       <span class="c1">% samples taken during a fold</span>
+<span class="n">xh</span> <span class="o">=</span> <span class="n">xh</span> <span class="o">+</span> <span class="nb">mean</span><span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">xh</span><span class="p">);</span>                      <span class="c1">% recovery is unique up to a constant</span>
+
+<span class="nb">plot</span><span class="p">(</span><span class="n">t</span> <span class="o">*</span> <span class="mf">1e6</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="s1">'LineWidth'</span><span class="p">,</span> <span class="mi">6</span><span class="p">);</span> <span class="nb">hold</span> <span class="n">on</span>
+<span class="nb">plot</span><span class="p">(</span><span class="n">t</span> <span class="o">*</span> <span class="mf">1e6</span><span class="p">,</span> <span class="n">y</span><span class="p">);</span> <span class="nb">plot</span><span class="p">(</span><span class="n">t</span> <span class="o">*</span> <span class="mf">1e6</span><span class="p">,</span> <span class="n">xh</span><span class="p">)</span>
+<span class="nb">xlabel</span><span class="p">(</span><span class="s1">'Time (\mus)'</span><span class="p">);</span> <span class="nb">ylabel</span><span class="p">(</span><span class="s1">'Voltage (V)'</span><span class="p">);</span> <span class="nb">legend</span><span class="p">(</span><span class="s1">'input'</span><span class="p">,</span> <span class="s1">'folded output'</span><span class="p">,</span> <span class="s1">'recovered'</span><span class="p">)</span>
+</code></pre></div>  </div>
+
+</div>
+
+<div class="wave-card">
+  <div class="unfold-demo" data-record="S02" data-lambda="0.36" data-csv="/data/files/S02.csv">
+    <noscript><p class="wave-status">The figure requires JavaScript.</p></noscript>
+  </div>
+</div>
+<p class="wave-caption">Record S02 recovered in the browser with the code above.</p>
+  </section>
+
+
+    </main>
+    
+
+
+<footer class="background" style="--image: url('/images/header.svg')" data-dark="true" data-size="wide">
+  <!--
+    <div>
+      Extra details like contact info or address
+    </div>
+  -->
+
+  <div>
+    
+      
+      
+      
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="mailto:lu.gan@brunel.ac.uk" data-tooltip="Email" data-style="bare" aria-label="Email">
+      <i class="icon fa-solid fa-envelope"></i>
+      
+    </a>
+  </div>
+
+
+    
+      
+      
+      
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://scholar.google.com/citations?user=oQXJrRYAAAAJ" data-tooltip="Google Scholar" data-style="bare" aria-label="Google Scholar">
+      <i class="icon fa-brands fa-google"></i>
+      
+    </a>
+  </div>
+
+
+    
+      
+      
+      
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://github.com/brunel-modulo-adc-lab" data-tooltip="GitHub" data-style="bare" aria-label="GitHub">
+      <i class="icon fa-brands fa-github"></i>
+      
+    </a>
+  </div>
+
+
+    
+  </div>
+
+  <div>
+    © 2026
+    Modulo ADC Research
+      |   Built with
+    <a href="https://github.com/greenelab/lab-website-template">
+      Lab Website Template
+    </a>
+  </div>
+
+  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
+</footer>
+
+  </body>
+</html>

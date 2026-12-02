@@ -1,0 +1,374 @@
+[data-dark=false] {
+  --wave-input: #257de0;
+  --wave-output: #f47230;
+  --wave-recovered: #00b894;
+  --wave-ink: #666666;
+  --wave-grid: #ececec;
+  --wave-axis: #c2c2c2;
+}
+
+[data-dark=true] {
+  --wave-input: #338ced;
+  --wave-output: #e76624;
+  --wave-recovered: #00a888;
+  --wave-ink: #9c9c9c;
+  --wave-grid: #2a2a2a;
+  --wave-axis: #474747;
+}
+
+.data-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 30px 0 10px 0;
+}
+
+.data-actions .button {
+  margin: 0;
+}
+
+.file-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 0 30px 0;
+}
+
+.file-links > span {
+  margin-right: 4px;
+  color: var(--dark-gray);
+  font-size: 0.9rem;
+}
+
+.file-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border: solid 1px var(--light-gray);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: border-color var(--transition), color var(--transition);
+}
+
+.file-links a:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.file-links .icon {
+  color: var(--primary);
+}
+
+.wave-card {
+  margin-top: 30px;
+  padding: 14px 18px 10px 18px;
+  border-radius: var(--rounded);
+  background: var(--background);
+  box-shadow: var(--shadow);
+}
+
+.wave {
+  text-align: left;
+}
+
+.wave-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 20px;
+  margin-bottom: 4px;
+}
+
+.wave-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+}
+
+.wave-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 8px;
+  border: none;
+  border-radius: var(--rounded);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.wave-key:hover {
+  background: var(--overlay);
+}
+
+.wave-key[aria-pressed=false] {
+  opacity: 0.4;
+}
+
+.wave-key[aria-pressed=false] .wave-swatch {
+  filter: grayscale(1);
+}
+
+.wave-swatch {
+  flex-shrink: 0;
+  display: inline-block;
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--color);
+}
+
+.wave-key[data-kind=band] .wave-swatch,
+.wave-swatch[data-kind=band] {
+  height: 7px;
+  opacity: 0.35;
+}
+
+.wave-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--gray);
+  font-size: 0.85rem;
+}
+
+.wave-reset {
+  padding: 3px 10px;
+  border: solid 1px var(--light-gray);
+  border-radius: var(--rounded);
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.wave-reset:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.wave-frame {
+  position: relative;
+  min-height: 120px;
+  transition: opacity var(--transition);
+}
+
+.wave-frame[data-loading] {
+  opacity: 0.5;
+}
+
+.wave-svg {
+  display: block;
+  max-width: 100%;
+  overflow: visible;
+  font-family: var(--body);
+  font-variant-numeric: tabular-nums;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.wave-svg:focus {
+  outline: none;
+}
+
+.wave-svg:focus-visible {
+  outline: solid 2px var(--primary);
+  outline-offset: 4px;
+  border-radius: var(--rounded);
+}
+
+.wave-grid line {
+  stroke: var(--wave-grid);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+
+.wave-grid .wave-axis {
+  stroke: var(--wave-axis);
+}
+
+.wave-label text {
+  fill: var(--wave-ink);
+  font-size: 12px;
+}
+
+.wave-label .wave-axis-title {
+  fill: var(--wave-ink);
+  font-size: 12px;
+  font-weight: var(--semi-bold);
+}
+
+.wave-line,
+.wave-band,
+.wave-step {
+  fill: none;
+  stroke: var(--color);
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.wave-line {
+  stroke-width: 2;
+}
+
+.wave-band {
+  stroke-width: 8;
+  opacity: 0.28;
+}
+
+.wave-step {
+  stroke-width: 2;
+}
+
+.wave-input {
+  --color: var(--wave-input);
+}
+
+.wave-output {
+  --color: var(--wave-output);
+}
+
+.wave-recovered {
+  --color: var(--wave-recovered);
+}
+
+.wave-ink {
+  --color: var(--wave-ink);
+}
+
+.unfold-demo .wave-line.wave-output {
+  stroke-width: 1.5;
+}
+
+.wave-hit {
+  fill: transparent;
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+
+.wave-brush {
+  fill: var(--primary);
+  opacity: 0.12;
+}
+
+.wave-crosshair line {
+  stroke: var(--wave-ink);
+  stroke-width: 1;
+  opacity: 0.6;
+}
+
+.wave-dot {
+  fill: var(--color);
+  stroke: var(--background);
+  stroke-width: 2;
+}
+
+.wave-tip {
+  position: absolute;
+  z-index: 2;
+  min-width: 150px;
+  padding: 8px 10px;
+  border: solid 1px var(--light-gray);
+  border-radius: var(--rounded);
+  background: var(--background);
+  box-shadow: var(--shadow);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  pointer-events: none;
+}
+
+.wave-tip-time {
+  color: var(--dark-gray);
+  font-variant-numeric: tabular-nums;
+}
+
+.wave-tip-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.wave-tip-row strong {
+  font-weight: var(--bold);
+  font-variant-numeric: tabular-nums;
+}
+
+.wave-tip-name {
+  color: var(--dark-gray);
+}
+
+.wave-status {
+  margin: 0;
+  color: var(--dark-gray);
+  text-align: center;
+}
+
+.wave-status:empty {
+  display: none;
+}
+
+.wave-caption {
+  margin: 12px 0 0 0;
+  font-style: italic;
+  text-align: center;
+  line-height: var(--compact);
+}
+
+.code-tabs {
+  margin: 30px 0;
+  text-align: left;
+}
+
+.code-tabs div.highlighter-rouge {
+  margin: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.code-tab-bar {
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+  padding: 6px 6px 0 6px;
+  border-top-left-radius: var(--rounded);
+  border-top-right-radius: var(--rounded);
+  background: #1f1f1f;
+}
+
+.code-tab,
+.code-copy {
+  padding: 6px 14px;
+  border: none;
+  border-radius: var(--rounded) var(--rounded) 0 0;
+  background: none;
+  color: #a0a0a0;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.code-tab:hover,
+.code-copy:hover {
+  color: #ffffff;
+}
+
+.code-tab[aria-selected=true] {
+  background: #2d2d2d;
+  color: #ffffff;
+}
+
+.code-copy {
+  margin-left: auto;
+}
+
+/*# sourceMappingURL=signals.css.map */
