@@ -1,0 +1,77 @@
+# Measured single-channel records offered on the Data page (data/index.md).
+#
+# The downloadable files in data/files/ are generated from the oscilloscope
+# files in _release/raw/<id>/ by
+#   python _release/build.py
+# To add a record, copy its oscilloscope files to _release/raw/<id>/, add an
+# entry below, and run the script (see MAINTAINING.md).
+
+- id: S01
+  name: Sinc pulse
+  signal: Sinc pulse
+  bandwidth: 320 kHz
+  repetition: 16 kHz          # repetition rate of the input (oscilloscope readout)
+  lambda: 0.36                # folding threshold λ in V
+  rho: "3.0"                  # folding-depth ratio ρ
+  rate: 100 MS/s              # oscilloscope sampling rate
+  of: 156                     # oversampling factor, rate / (2 × bandwidth)
+  samples: "2,500"
+  duration: 25 µs
+  scope: Tektronix TDS1012C-EDU
+  captured: August 2025       # oscilloscope time stamp
+  raw: F0000                  # prefix of the oscilloscope files
+  input: CH2                  # oscilloscope channel of the input
+  output: CH1                 # oscilloscope channel of the folded output
+  input_offset: -0.04         # V, added to the recorded input to match the DC level of the folding circuit
+
+- id: S02
+  name: Mixed sinc
+  signal: Sum of sinc pulses
+  bandwidth: 100 kHz
+  repetition: 10 kHz
+  lambda: 0.36
+  rho: "4.2"
+  rate: 25 MS/s
+  of: 125
+  samples: "2,500"
+  duration: 100 µs
+  scope: Tektronix TDS1012C-EDU
+  captured: September 2025
+  raw: F0001
+  input: CH2
+  output: CH1
+  input_offset: 0.70
+
+- id: S03
+  name: Mixed sinc
+  signal: Sum of sinc pulses
+  repetition: 1 kHz
+  lambda: 0.1
+  rho: "7.6"
+  rate: 500 kS/s
+  samples: "2,500"
+  duration: 5 ms
+  scope: Tektronix TDS1012C-EDU
+  captured: December 2025
+  raw: F0028
+  input: CH1
+  output: CH2
+  input_offset: 0
+
+- id: S04
+  name: Sinc pulse
+  signal: Sinc pulse
+  bandwidth: 19.3 kHz
+  repetition: 1 kHz
+  lambda: 0.48
+  rho: "5.7"
+  rate: 5 MS/s
+  of: 129
+  samples: "2,500"
+  duration: 500 µs
+  scope: Tektronix TBS1052B-EDU
+  captured: May 2026
+  raw: F0001
+  input: CH1
+  output: CH2
+  input_offset: 0

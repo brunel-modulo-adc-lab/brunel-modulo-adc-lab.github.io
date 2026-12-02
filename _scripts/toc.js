@@ -37,6 +37,29 @@
     window.addEventListener("resize", place);
     window.addEventListener("scroll", place, { passive: true });
 
+    // give entries that pass over a dark banner section the dark-mode colors
+    const banners = [
+      ...document.querySelectorAll('main section[data-dark="true"]'),
+    ];
+    const entries = [...toc.querySelectorAll(".toc-heading, a")];
+    const recolor = () => {
+      const boxes = banners.map((banner) => banner.getBoundingClientRect());
+      entries.forEach((entry) => {
+        const { top, bottom } = entry.getBoundingClientRect();
+        const middle = (top + bottom) / 2;
+        if (boxes.some((box) => middle > box.top && middle < box.bottom))
+          entry.setAttribute("data-dark", "true");
+        else entry.removeAttribute("data-dark");
+      });
+    };
+    if (banners.length) {
+      recolor();
+      window.addEventListener("resize", recolor);
+      window.addEventListener("scroll", recolor, { passive: true });
+      // lazy images and charts change the page height without scrolling
+      new ResizeObserver(recolor).observe(document.body);
+    }
+
     // highlight last heading scrolled past
     const highlight = () => {
       let active = 0;

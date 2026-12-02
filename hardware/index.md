@@ -35,6 +35,8 @@ An FPGA-calibrated modulo ADC prototype with up to four channels, which extends 
 
 {% include cols.html col1=col1 col2=col2 %}
 
+Oscilloscope records of the input and the folded output of the prototype can be downloaded on the [Data](../data/) page.
+
 {% include section.html %}
 
 ## Architecture

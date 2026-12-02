@@ -48,6 +48,12 @@
   - `theorem.scss`：定理框和 Problem/Approach/Result 网格（`.summary`）
   - `toc.scss` / `toc.js`：研究页和首页的左侧导航
   - `team.scss`：Team 页左右布局
+  - `signals.scss` / `signals.js`：Data 页的示例图和代码标签页
+- **Data 页（实测数据）**：
+  - 页面只放下载链接和一个恢复示例，不放参数汇总和记录表格，每条记录的参数写在压缩包的 README 里。
+  - 单条记录的下载链接由 `_data/signals.yaml` 生成。下载文件由 `_release/build.py` 从 `_release/raw/` 生成，不要手改 `data/files/`。
+  - 只公开数据，不放算法代码（原始文件夹里的 `.m` 脚本、第三方算法都不放）。
+  - 示例的恢复步骤在 `signals.js`（浏览器里画图）和页面上的 Python/MATLAB 代码里各写了一遍，改一处要同步改另外两处。
 - **成员页**：`_layouts/member.html`，支持 `email`、`email-2`、`google-scholar`、`home-page` 字段，以及顶层的 `papers`（没有 Scholar 时，页面底部链接到这里）。
 - **编码**：文件用 UTF-8 不带 BOM。PowerShell 5 的 `Set-Content -Encoding utf8` 会加 BOM，会破坏 front matter。
 - **Shell**：在 Git Bash 的 heredoc 里写 Python 时，反斜杠会被转义（`\frac` 变成换页符）。含 LaTeX 的内容用 Write 工具写文件。

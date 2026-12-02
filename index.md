@@ -116,6 +116,13 @@ A low-resolution ADC can thus acquire signals whose amplitude exceeds its input 
 
 {% include cols.html col1=col1 col2=col2 %}
 
+{%
+  include button.html
+  link="data"
+  text="Measured signals"
+  style="bare"
+%}
+
 {% include section.html %}
 
 ## Recent Publications

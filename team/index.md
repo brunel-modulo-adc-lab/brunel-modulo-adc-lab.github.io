@@ -1,7 +1,7 @@
 ---
 title: Team
 nav:
-  order: 6
+  order: 7
   tooltip: About our team
 ---
 

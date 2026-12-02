@@ -46,6 +46,7 @@
 | 改 Team 页、照片墙 | `team/index.md`，照片墙图片是 `images/team/food-wall.jpg` |
 | 改联系方式 | `contact/index.md` |
 | 加图片 | 放到 `images/figs/`，在正文里照已有的 `{% include figure.html image="..." caption="..." %}` 写一行 |
+| 加一组实测数据（Data 页） | 示波器文件（两个通道的 CSV、`.SET`、截图转成 PNG）放到 `_release/raw/编号/`，在 `_data/signals.yaml` 照已有条目加一条，再在仓库根目录运行 `python _release/build.py`（需要 numpy、scipy、PyYAML）。脚本生成 `data/files/` 下的下载文件，页面上的下载链接会自动更新 |
 
 成员页 `_members/xxx.md` 里 `links:` 下可用的字段：
 
@@ -82,6 +83,8 @@ links:
 3. 浏览器打开 <http://127.0.0.1:4000>，改文件后页面会自动刷新。
 
 用 `Gemfile.local` 是为了让 Windows 下生成的依赖锁文件不和仓库里 Linux 用的 `Gemfile.lock` 冲突，`Gemfile.local` 不需要提交。这些步骤也可以直接让 Claude 帮忙做。
+
+如果构建时报 `Could not open library 'libcurl'`，是 `_plugins/misc.rb` 引用的 html-proofer 找不到 libcurl。Git for Windows 自带这个库，构建前先运行 `set RUBY_DLL_PATH=C:\Program Files\Git\mingw64\bin` 即可。
 
 ---
 
