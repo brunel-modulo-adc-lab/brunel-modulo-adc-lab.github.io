@@ -6,3 +6,21 @@
 .float ~ h2 {
   display: flow-root;
 }
+
+// larger portrait on member pages
+.float .portrait {
+  width: 260px;
+}
+
+// acknowledgements start below the portrait and use the full width,
+// set in the same serif as Dr Gan's quote on the Team page
+.member-ack {
+  clear: both;
+  padding-top: 20px;
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  font-size: 1.1rem;
+}
+
+.member-ack p {
+  text-align: justify;
+}

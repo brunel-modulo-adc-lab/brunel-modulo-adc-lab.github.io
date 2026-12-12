@@ -17,6 +17,8 @@ Dr Wenyi Yan received the B.S. degree in communication engineering from Chongqin
 
 She received the Ph.D. degree from Brunel University of London, London, U.K. Her research interests include the acquisition of high dynamic range signals using modulo ADCs and the associated hardware and algorithm design.
 
+<div class="member-ack" markdown="1">
+
 ## Acknowledgements
 
 My deepest gratitude goes to my supervisor, Dr. Lu Gan. Over these years she has guided me in life as much as in research, showing me by her own example how to become a better person, and she is the finest role model I could have asked for. When I wanted to back down from a difficulty, she encouraged me to push on; when the pressure grew heavy, she reminded me to look after my health, that less is more. She gave me a relaxed, healthy space to explore freely, respected my own ideas, and was always close by, ready to step in the moment I needed her. I hope one day to be like her: optimistic, strong, kind, driven, responsible, patient, and wise, and I will keep learning from her long after I graduate. Slow a student as I have been, she never once gave up on teaching me. Whatever clarity and rigour this thesis and our papers have, they owe in large part to her.
@@ -34,3 +36,5 @@ How lucky I am to have Mr. Haoming Xiang (a chef of professorial rank) and Mr. Y
 I gratefully acknowledge Brunel University of London, whose funding made my PhD possible. I would also like to thank all the teachers of the TNE programme; as a student in its first cohort, I have seen the care they put into it, and everything they gave us.
 
 There are many more people I would like to thank than I can name here, and I must be very lucky to have met so many warm and kind people. To everyone who helped me through these four years: thank you. Because of you, it has been a wonderfully happy time.
+
+</div>
