@@ -1,0 +1,8 @@
+---
+---
+
+// member pages: headings in the bio sit beside the floated portrait,
+// so their underline stops at the text column instead of crossing the portrait
+.float ~ h2 {
+  display: flow-root;
+}
