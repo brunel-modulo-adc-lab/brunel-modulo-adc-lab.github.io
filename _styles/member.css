@@ -2,4 +2,19 @@
   display: flow-root;
 }
 
+.float .portrait {
+  width: 260px;
+}
+
+.member-ack {
+  clear: both;
+  padding-top: 20px;
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  font-size: 1.1rem;
+}
+
+.member-ack p {
+  text-align: justify;
+}
+
 /*# sourceMappingURL=member.css.map */
