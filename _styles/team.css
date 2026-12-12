@@ -56,7 +56,8 @@
   }
 }
 section:has(.team-banner) {
-  aspect-ratio: 2000/1049;
+  aspect-ratio: 1280/360;
+  min-height: 160px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -69,6 +70,11 @@ section:has(.team-banner):before {
 .team-banner h1 {
   margin: 0;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.team-reel {
+  max-width: 800px;
+  margin: 0 auto;
 }
 
 .carousel-frame {

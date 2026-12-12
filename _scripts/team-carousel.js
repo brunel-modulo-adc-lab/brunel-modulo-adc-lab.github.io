@@ -1,6 +1,6 @@
 /*
-  team page: swipeable video carousel.
-  plays only the slide in view, adds arrows and dots.
+  team page: swipeable carousels of photos or videos.
+  adds arrows and dots; for videos, plays only the slide in view.
 */
 
 {
@@ -34,13 +34,16 @@
       const observer = new IntersectionObserver(
         (entries) => {
           for (const { target, isIntersecting } of entries) {
+            const video = target.tagName === "VIDEO";
             if (isIntersecting) {
-              target.preload = "auto";
-              target.play().catch(() => {});
+              if (video) {
+                target.preload = "auto";
+                target.play().catch(() => {});
+              }
               dotButtons.forEach((dot, i) =>
                 dot.toggleAttribute("data-active", slides[i] === target)
               );
-            } else target.pause();
+            } else if (video) target.pause();
           }
         },
         { threshold: 0.6 }
