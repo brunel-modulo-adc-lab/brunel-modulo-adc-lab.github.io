@@ -5,7 +5,7 @@
 
 .team-layout {
   display: grid;
-  grid-template-columns: 3fr 2fr;
+  grid-template-columns: 1fr 1fr;
   gap: 40px;
   align-items: center;
 }
@@ -22,7 +22,7 @@
 .team-members .center.team-grid-2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
-  width: 67%;
+  width: 80%;
   margin: 0 auto;
 }
 
@@ -40,6 +40,12 @@
   width: 100%;
   max-width: 240px;
   margin: 12px 0;
+}
+
+// smaller photos, but keep the full width for the text under them
+.team-layout .portrait-image {
+  width: 170px;
+  max-width: 100%;
 }
 
 .team-wall {
