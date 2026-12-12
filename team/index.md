@@ -22,9 +22,9 @@ nav:
 </div>
 
 <blockquote class="team-quote">
-  <p>Besides nudging my students along with their research, I also nudge everyone to exercise regularly. I hope each of you finishes your PhD with solid research and good health.</p>
+  <p>&ldquo;Besides nudging my students along with their research, I also nudge everyone to exercise regularly. I hope each of you finishes your PhD with solid research and good health.</p>
   <p>We have no requirements on your previous university and no ranking cut-off. Meeting the formal application requirements of Brunel is enough.</p>
-  <p><strong>We always welcome students who love research, stay curious, are keen to learn, and look after their physical and mental health.</strong></p>
+  <p><strong>We always welcome students who love research, stay curious, are keen to learn, and look after their physical and mental health.&rdquo;</strong></p>
   <p class="team-quote-by">Dr Lu Gan</p>
 </blockquote>
 
