@@ -66,7 +66,8 @@
 
 // team page banner: group photo as section background
 section:has(.team-banner) {
-  aspect-ratio: 2000 / 1049; // show the whole photo, down to the waist
+  aspect-ratio: 1280 / 360; // banner photo is pre-cropped to this strip
+  min-height: 160px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -81,7 +82,12 @@ section:has(.team-banner):before {
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
 }
 
-// team page: swipeable video carousel in place of the photo wall
+// team page: swipeable carousels (photos beside the members, videos below)
+.team-reel {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
 .carousel-frame {
   position: relative;
 }

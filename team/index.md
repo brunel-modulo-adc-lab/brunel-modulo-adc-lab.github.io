@@ -5,7 +5,7 @@ nav:
   tooltip: About our team
 ---
 
-{% include section.html background="images/team/group-photo-full.jpg" dark=true %}
+{% include section.html background="images/team/banner-team.jpg" dark=true %}
 
 <div class="team-banner" markdown="1">
 
@@ -34,6 +34,24 @@ nav:
   <div class="carousel-frame">
   <div class="carousel-track">
     {% for i in (1..5) %}
+    <img class="carousel-slide" src="{{ "images/team/photos/team-photo-" | append: i | append: ".jpg" | relative_url }}" alt="Group photo {{ i }} of 5" {% if i > 1 %}loading="lazy"{% endif %}>
+    {% endfor %}
+  </div>
+  <button class="carousel-prev" type="button" aria-label="Previous photo">&#8249;</button>
+  <button class="carousel-next" type="button" aria-label="Next photo">&#8250;</button>
+  </div>
+  <div class="carousel-dots"></div>
+</figure>
+</div>
+
+{% include section.html %}
+
+## Behind the Scenes
+
+<figure class="team-reel team-carousel">
+  <div class="carousel-frame">
+  <div class="carousel-track">
+    {% for i in (1..5) %}
     <video class="carousel-slide" src="{{ "images/team/videos/team-pose-" | append: i | append: ".mp4" | relative_url }}" poster="{{ "images/team/videos/team-pose-" | append: i | append: ".jpg" | relative_url }}" muted loop playsinline preload="{% if i == 1 %}auto{% else %}none{% endif %}" aria-label="Group photo outtake {{ i }} of 5"></video>
     {% endfor %}
   </div>
@@ -41,9 +59,7 @@ nav:
   <button class="carousel-next" type="button" aria-label="Next video">&#8250;</button>
   </div>
   <div class="carousel-dots"></div>
-  <figcaption>Behind the scenes of our group photos.</figcaption>
 </figure>
-</div>
 
 {% include section.html %}
 
