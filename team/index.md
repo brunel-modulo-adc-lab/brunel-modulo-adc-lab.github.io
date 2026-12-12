@@ -22,14 +22,26 @@ nav:
 {% include list.html data="members" component="portrait" filter="role == 'reader'" %}
 </div>
 
-<div class="center">
-{% include list.html data="members" component="portrait" filter="role != 'reader'" %}
+<div class="center team-grid-2">
+{% include list.html data="members" component="portrait" filter="name == 'Dr Jiahui Cao'" %}
+{% include list.html data="members" component="portrait" filter="name == 'Wenyi Yan'" %}
+{% include list.html data="members" component="portrait" filter="name == 'Haoming Xiang'" %}
+{% include list.html data="members" component="portrait" filter="name == 'Yutao Jin'" %}
 </div>
 
 </div>
-<figure class="team-wall">
-  <img src="{{ "images/team/food-wall.jpg" | relative_url }}" alt="Photo wall of dishes from group dinners" loading="lazy">
-  <figcaption>Group dinners.</figcaption>
+<figure class="team-wall team-carousel">
+  <div class="carousel-frame">
+  <div class="carousel-track">
+    {% for i in (1..5) %}
+    <video class="carousel-slide" src="{{ "images/team/videos/team-pose-" | append: i | append: ".mp4" | relative_url }}" poster="{{ "images/team/videos/team-pose-" | append: i | append: ".jpg" | relative_url }}" muted loop playsinline preload="{% if i == 1 %}auto{% else %}none{% endif %}" aria-label="Group photo outtake {{ i }} of 5"></video>
+    {% endfor %}
+  </div>
+  <button class="carousel-prev" type="button" aria-label="Previous video">&#8249;</button>
+  <button class="carousel-next" type="button" aria-label="Next video">&#8250;</button>
+  </div>
+  <div class="carousel-dots"></div>
+  <figcaption>Behind the scenes of our group photos.</figcaption>
 </figure>
 </div>
 
