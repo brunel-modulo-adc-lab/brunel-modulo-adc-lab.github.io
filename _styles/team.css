@@ -48,7 +48,9 @@
   border: none;
   position: relative;
   font-style: italic;
-  line-height: 1.7;
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  font-size: 1.3rem;
+  line-height: 1.6;
 }
 
 .team-quote p {
