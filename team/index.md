@@ -30,7 +30,7 @@ nav:
 
 <div class="team-grid-2">
 {% include list.html data="members" component="portrait" filter="name == 'Dr Jiahui Cao'" %}
-{% include list.html data="members" component="portrait" filter="name == 'Wenyi Yan'" %}
+{% include list.html data="members" component="portrait" filter="name == 'Dr Wenyi Yan'" %}
 {% include list.html data="members" component="portrait" filter="name == 'Haoming Xiang'" %}
 {% include list.html data="members" component="portrait" filter="name == 'Yutao Jin'" %}
 <p class="team-order-note">(Listed by seniority.)</p>

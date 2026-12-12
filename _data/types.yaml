@@ -18,6 +18,10 @@ phd:
   icon: fa-solid fa-graduation-cap
   description: PhD Student
 
+phd-graduate:
+  icon: fa-solid fa-user-graduate
+  description: PhD Graduate
+
 undergrad:
   icon: fa-solid fa-user-graduate
   description: Undergraduate Student

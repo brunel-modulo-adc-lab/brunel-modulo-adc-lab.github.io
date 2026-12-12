@@ -8,6 +8,7 @@ aliases:
   - L. Gan
   - L Gan
 links:
+  linkedin: https://www.linkedin.com/in/lu-gan-461a3611/
   email: lu.gan@brunel.ac.uk
   home-page: https://people.brunel.ac.uk/~eestllg/personal.html
 papers: https://people.brunel.ac.uk/~eestllg/publications.html

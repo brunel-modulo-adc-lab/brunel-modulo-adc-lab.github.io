@@ -7,6 +7,7 @@ aliases:
   - Y. Jin
   - Y Jin
 links:
+  linkedin: https://www.linkedin.com/in/yutao-jin-267909323/
   email: yutao.jin@brunel.ac.uk
   google-scholar: b2c1qdkAAAAJ
 ---
