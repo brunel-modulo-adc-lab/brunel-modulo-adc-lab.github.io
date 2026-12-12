@@ -121,7 +121,8 @@ section:has(.team-banner):before {
 }
 
 .team-reel {
-  margin: 0;
+  margin: 0 auto;
+  max-width: calc((100vh - 200px) * 16 / 9);
 }
 
 .carousel-frame {
