@@ -1,0 +1,1 @@
+{"version":3,"sourceRoot":"","sources":["member.scss"],"names":[],"mappings":"AAEA;EACE","sourcesContent":["// member pages: headings in the bio sit beside the floated portrait,\n// so their underline stops at the text column instead of crossing the portrait\n.float ~ h2 {\n  display: flow-root;\n}\n"],"file":"member.css"}
