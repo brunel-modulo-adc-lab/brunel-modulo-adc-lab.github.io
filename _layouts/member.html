@@ -35,11 +35,8 @@ layout: default
 
 {% endcapture %}
 
-{% include float.html content=floatcontent %}
-
-{{ content }}
-
-<p class="center">
+{% capture paperslink %}
+<p class="center member-papers">
   {% if scholar %}
     <a href="https://scholar.google.com/citations?user={{ scholar }}">
       See {{ page.name | default: page.title }}'s papers on Google Scholar
@@ -50,3 +47,25 @@ layout: default
     </a>
   {% endif %}
 </p>
+{% endcapture %}
+
+{% comment %}
+  portrait and bio side by side, bio vertically centred;
+  anything from the acknowledgements on spans the full width below
+{% endcomment %}
+{% assign ackmark = '<div class="member-ack">' %}
+{% assign parts = content | split: ackmark %}
+
+<div class="member-top">
+  <div class="member-side">
+    {{ floatcontent | markdownify }}
+  </div>
+  <div class="member-bio">
+    {{ parts[0] }}
+    {{ paperslink }}
+  </div>
+</div>
+
+{% if parts.size > 1 %}
+  {{ ackmark }}{{ parts[1] }}
+{% endif %}

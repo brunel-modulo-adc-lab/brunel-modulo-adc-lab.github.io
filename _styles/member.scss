@@ -1,21 +1,54 @@
 ---
 ---
 
-// member pages: headings in the bio sit beside the floated portrait,
-// so their underline stops at the text column instead of crossing the portrait
-.float ~ h2 {
-  display: flow-root;
+// member pages: portrait column and bio side by side, bio centred vertically
+.member-top {
+  display: flex;
+  align-items: center;
+  gap: 50px;
 }
 
-// larger portrait on member pages
-.float .portrait {
+.member-side {
+  flex: 0 0 280px;
+}
+
+.member-side > * {
+  margin: 0 !important;
+}
+
+.member-side .portrait {
   width: 260px;
+  margin: 0 auto 20px !important;
+  display: flex;
 }
 
-// acknowledgements start below the portrait and use the full width,
-// set in the same serif as Dr Gan's quote on the Team page
+.member-bio {
+  flex: 1;
+  font-size: 1.1rem;
+}
+
+.member-bio > :first-child {
+  margin-top: 0;
+}
+
+.member-papers {
+  margin-top: 30px;
+}
+
+@media (max-width: 800px) {
+  .member-top {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .member-side {
+    flex: none;
+  }
+}
+
+// acknowledgements use the full width below, in the same serif as Dr Gan's quote
 .member-ack {
-  clear: both;
   padding-top: 20px;
   font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   font-size: 1.1rem;
@@ -23,4 +56,12 @@
 
 .member-ack p {
   text-align: justify;
+}
+
+// narrow screens: justified text leaves big gaps between words
+@media (max-width: 800px) {
+  .member-bio p,
+  .member-ack p {
+    text-align: left;
+  }
 }
