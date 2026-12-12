@@ -134,8 +134,11 @@ section:has(.team-banner):before {
   margin: 0 auto;
 }
 
+// small enough to see the whole video without scrolling:
+// height = window height minus the sticky header, the heading and the dots
 .team-reel {
-  margin: 0;
+  margin: 0 auto;
+  max-width: calc((100vh - 200px) * 16 / 9);
 }
 
 .carousel-frame {
