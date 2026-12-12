@@ -5,6 +5,7 @@ layout: default
 {% assign scholar = page.links["google-scholar"] %}
 {% assign homepage = page.links["home-page"] %}
 {% assign email2 = page.links["email-2"] %}
+{% assign linkedin = page.links.linkedin %}
 
 {% capture floatcontent %}
 
@@ -19,6 +20,13 @@ layout: default
   {% endif %}
   {% if scholar %}
     <a href="https://scholar.google.com/citations?user={{ scholar }}">Google Scholar</a><br>
+  {% endif %}
+  {% if linkedin %}
+    {% if linkedin contains "linkedin.com" %}
+      <a href="{{ linkedin }}">LinkedIn</a><br>
+    {% else %}
+      <a href="https://www.linkedin.com/in/{{ linkedin }}">LinkedIn</a><br>
+    {% endif %}
   {% endif %}
   {% if homepage %}
     <a href="{{ homepage }}">Personal home page</a>

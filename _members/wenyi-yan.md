@@ -7,7 +7,7 @@ aliases:
   - W. Yan
   - W Yan
 links:
-  email: wenyi.yan@brunel.ac.uk
+  email: wenyilas@outlook.com
   google-scholar: oQXJrRYAAAAJ
 ---
 
