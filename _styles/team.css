@@ -1,6 +1,6 @@
 .team-layout {
   display: grid;
-  grid-template-columns: 2fr 1fr;
+  grid-template-columns: 3fr 2fr;
   gap: 40px;
   align-items: center;
 }
@@ -12,6 +12,18 @@
   justify-items: center;
 }
 
+.team-members .center.team-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  width: 67%;
+  margin: 0 auto;
+}
+
+@media (max-width: 800px) {
+  .team-members .center.team-grid-2 {
+    width: 100%;
+  }
+}
 .team-members .center:first-child .portrait {
   grid-column: 2;
 }
@@ -57,6 +69,78 @@ section:has(.team-banner):before {
 .team-banner h1 {
   margin: 0;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.carousel-frame {
+  position: relative;
+}
+
+.carousel-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  border-radius: var(--rounded);
+  box-shadow: var(--shadow);
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  scroll-snap-align: start;
+  background: #000;
+}
+
+.carousel-prev,
+.carousel-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.carousel-prev {
+  left: 8px;
+}
+
+.carousel-next {
+  right: 8px;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.carousel-dots button {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: var(--light-gray, #ccc);
+  cursor: pointer;
+}
+
+.carousel-dots button[data-active] {
+  background: var(--primary, #0f2a5c);
 }
 
 /*# sourceMappingURL=team.css.map */
