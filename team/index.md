@@ -40,7 +40,7 @@ nav:
   <div class="carousel-frame">
   <div class="carousel-track">
     {% for i in (1..5) %}
-    <img class="carousel-slide" src="{{ "images/team/photos/team-photo-" | append: i | append: ".jpg" | relative_url }}" alt="Group photo {{ i }} of 5" {% if i > 1 %}loading="lazy"{% endif %}>
+    <img class="carousel-slide" src="{{ "images/team/photos/team-pic-" | append: i | append: ".jpg" | relative_url }}" alt="Group photo {{ i }} of 5" {% if i > 1 %}loading="lazy"{% endif %}>
     {% endfor %}
   </div>
   <button class="carousel-prev" type="button" aria-label="Previous photo">&#8249;</button>
