@@ -58,6 +58,25 @@
   text-align: justify;
 }
 
+.member-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: center;
+}
+
+.member-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .member-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
 // narrow screens: justified text leaves big gaps between words
 @media (max-width: 800px) {
   .member-bio p,
