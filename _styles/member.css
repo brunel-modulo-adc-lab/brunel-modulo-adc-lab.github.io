@@ -1,25 +1,33 @@
+section[data-size=member] {
+  padding: clamp(20px, 3vw, 40px) max(7.5%, (100% - 1600px) / 2);
+  --spacing: 1.6;
+  overflow-wrap: anywhere;
+}
+
 .member-top {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 3fr;
   align-items: center;
-  gap: 50px;
+  gap: clamp(24px, 3vw, 56px);
 }
 
 .member-side {
-  flex: 0 0 280px;
+  text-align: center;
 }
 
-.member-side > * {
-  margin: 0 !important;
+.member-contact {
+  margin: 0;
+  text-align: center;
 }
 
 .member-side .portrait {
-  width: 260px;
-  margin: 0 auto 20px !important;
+  width: min(100%, clamp(180px, 18vw, 300px));
+  max-width: 100%;
+  margin: 0 auto 16px;
   display: flex;
 }
 
 .member-bio {
-  flex: 1;
   font-size: 1.1rem;
 }
 
@@ -28,21 +36,19 @@
 }
 
 .member-papers {
-  margin-top: 30px;
+  margin: 20px 0 0;
 }
 
 @media (max-width: 800px) {
   .member-top {
-    flex-direction: column;
-    align-items: stretch;
+    grid-template-columns: 1fr;
     gap: 20px;
   }
-  .member-side {
-    flex: none;
+  .member-side .portrait {
+    width: clamp(160px, 45vw, 220px);
   }
 }
 .member-ack {
-  padding-top: 20px;
   font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   font-size: 1.1rem;
 }
@@ -64,7 +70,13 @@
   height: auto;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 900px) {
+  .member-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+@media (max-width: 540px) {
   .member-gallery {
     grid-template-columns: 1fr;
   }
