@@ -56,6 +56,8 @@ layout: default
 {% assign ackmark = '<div class="member-ack">' %}
 {% assign parts = content | split: ackmark %}
 
+{% include section.html size="member" %}
+
 <div class="member-top">
   <div class="member-side">
     {{ floatcontent | markdownify }}
